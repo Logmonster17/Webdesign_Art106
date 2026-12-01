@@ -1,7 +1,5 @@
 STYLE SHEET FOR SYB.HTML  
 
-
-        
 p {			
 font-family:Arial Bold, verdana, helvetica; 
 color:rgb(205, 214, 205); 
@@ -71,7 +69,6 @@ aside_right.png  {
   object-fit: cover;
   object-position: 15% 100%;
 }
-
 
 h4::first-letter {
     font-weight: bold;
